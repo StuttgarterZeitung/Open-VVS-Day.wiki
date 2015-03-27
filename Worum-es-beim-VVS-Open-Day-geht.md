@@ -1,0 +1,8 @@
+Die Stuttgarter Zeitung und der VVS laden am 16. Mai zum **Open VVS Day** ein. Open-Data-Experten, Programmierer, VVS-Nutzer und Webdesigner entwickeln gemeinsam Ideen und Werkzeuge, um den öffentlichen Nahverkehr in der Region Stuttgart und die Information für Fahrgäste zu verbessern – mithilfe von Daten, die der VVS zur Verfügung stellt.
+Die Veranstaltung findet in der Redaktion der Stuttgarter Zeitung statt, 25 Teilnehmer können mit dabei sein. Bewerben können sich nicht nur Programmierer oder Webentwickler, sondern auch Fahrgäste, die sich intensiv mit dem VVS-Auskunftssystem auseinandersetzen wollen. Außerdem sind Datenexperten vom VVS, StZ-Redakteure sowie Open-Data-Fachleute dabei.  
+Nach kurzen Impulsreferaten zu offenen Verkehrsdaten, VVS-Fahrgastinformation und der Berichterstattung über „S-Bahn-Chaos“ und Co. finden sich Arbeitsgruppen zusammen, um Ideen oder Software für eine datenbasierte Verbesserung des VVS zu entwickeln. Eine Jury bewertet am Ende des Open VVS Day die Ergebnisse.  
+Die Teilnahme ist kostenlos, Verpflegung inklusive. Der VVS unterstützt die Anreise mit öffentlichen Verkehrsmitteln.
+
+**Datum:** 16. Mai 2015, 9.30 Uhr. Möglichkeit zur Verlängerung in den 17. Mai  
+**Ort:** Pressehaus Stuttgart, Redaktion Stuttgarter Zeitung (2. Stock), Großer Newsroom, Plieninger Straße 150, 70567 Stuttgart  
+**Zielgruppe:** Open-Data-Experten, Programmierer, VVS-Nutzer und Webdesigner
